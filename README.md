@@ -1,32 +1,14 @@
+### Hi, I'm Luis 👋
 
-<h3> Hey there! 👋🏻</h3>
+Based in Berlin, moving into **OSINT**, **cyber threat intelligence** and **purple teaming**.
 
-<p>Full Stack dev who primarily uses JavaScript Technologies across the whole stack. I am interested in analytical and data-intensive web apps with backend API Systems.</p>
+**OSINT**
+- 🏆 Member of the 1st-place team, Trace Labs Global OSINT Search Party CTF, October 2026 (3 Search Parties in 2026, including DEF CON 34)
+- 📝 [Case write-ups and my investigation workflow](https://github.com/Sdaewa/security-writeups/tree/main/osint)
 
+**Threat intelligence**
+- 🔬 [Static analysis of a North Korea-linked fake-interview keylogger and C2](https://github.com/Sdaewa/security-writeups/blob/main/cti/fake-interview-keylogger-c2-analysis.md): payload staging, ATT&CK mapping, Sigma rules
 
-
-<h3> 🛠 Skills </h3>
-<a href= https://github.com/Sdaewa?tab=repositories&q=&type=&language=javascript&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/javascript.svg'> </a>
-<a href= https://github.com/Sdaewa?tab=repositories&q=&type=&language=nodejs&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/nodejs.svg'> </a>
-<a href= https://github.com/Sdaewa?tab=repositories&q=&type=&language=postgresql&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/express.svg'> </a>
-<a href= https://github.com/Sdaewa?tab=repositories&q=&type=&language=reactjs&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/reactjs.svg'> </a>
-<a href= https://github.com/Sdaewa?tab=repositories&q=&type=&language=nextjs&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/nextjs.svg'> </a>
-<a href= https://github.com/Sdaewa?tab=repositories&q=&type=&language=mongodb&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/mongodb.svg'> </a>
-<a href= https://github.com/Sdaewa?tab=repositories&q=&type=&language=arduino&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/docker.svg'> </a>
-<a href= https://github.com/Sdaewa?tab=repositories&q=&type=&language=git&sort= > <img width ='32px' src ='https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/git.svg'> </a>
-
-
-
-
-<h3> 📈 My GitHub Stats </h3>
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-<img align="left" src="https://github-readme-stats-ten-gilt.vercel.app/api?username=Sdaewa&count_private=true&show_icons=true&theme=default" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-<img align="center" src="https://github-readme-stats-ten-gilt.vercel.app/api/top-langs/?username=Sdaewa&theme=default" />
-</a>
-
-
-<!-- ![visitors](https://visitor-badge.glitch.me/badge?page_id=Sdaewa.Sdaewa) -->
-
+**Security engineering**
+- 🛡 Authorized, non-destructive security assessments of web apps
+- 🛠 Building **Exposure Sentinel**: a consent-based tool that monitors what an attacker can learn about a person
