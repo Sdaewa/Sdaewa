@@ -1,6 +1,6 @@
 ### Hi, I'm Luis 👋
 
-Based in Berlin, moving into **OSINT**, **cyber threat intelligence** and **purple teaming**.
+Based in Germany, moving into **OSINT**, **cyber threat intelligence** and **purple teaming**.
 
 **OSINT**
 - 🏆 Member of the 1st-place team, Trace Labs Global OSINT Search Party CTF, October 2026 (3 Search Parties in 2026, including DEF CON 34)
